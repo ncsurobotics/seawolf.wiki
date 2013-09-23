@@ -1,1 +1,0 @@
-Welcome to the seawolf5 wiki!
