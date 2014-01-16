@@ -1,11 +1,11 @@
-====== Seawolf Software Install ======
+###Seawolf Software Install
 Notes on installing Seawolf stuff.
 
 Written with Fedora, Debian, Mint, and Ubuntu in mind.  All the software _should_ work on Mac as well.  Note that this is not guaranteed to work on recent Fedora releases (>F19).
 
 We assume some basic command line knowledge in order to complete this.
 
-===== System Packages =====
+###System Packages
 Install these system packages with your package manager.  The package names given are Debian, Ubuntu, or Mint packages.  If you have Fedora, use the packages in parenthesis.
 
   * python-dev (python-devel)
@@ -23,7 +23,7 @@ Install these system packages with your package manager.  The package names give
 
 You can install OpenCV from source if you want.  If you do, skip installing the opencv- packages.  There is a tutorial for installing OpenCV from source on the wiki: [[::installing_opencv | Installing OpenCV]]
 
-===== Software Repositories ====
+###Software Repositories
 
 Seawolf's software is split into a number of repositories, all hosted online on github: https://github.com/ncsurobotics
 
@@ -38,9 +38,9 @@ Use git clone to get these:
   * https://github.com/ncsurobotics/svr.git
   * https://github.com/ncsurobotics/seawolf5.git
 
-===== Installation =====
+###Installation
 
-==== libseawolf ====
+####libseawolf
 Go into the libseawolf directory and run:
   $ make
   $ sudo make install
@@ -52,13 +52,13 @@ To test:
   $ python
   >>> import seawolf
 
-==== swpycv ====
+####swpycv
 Go into the swpycv directory and run:
   $ make
   $ sudo make install
   $ sudo ldconfig
 
-==== svr ====
+####svr
 Go into the svr directory and run:
   $ make
   $ sudo make install
@@ -68,12 +68,12 @@ To test:
   $ python
   >>> import svr
 
-===== Seawolf =====
+####Seawolf
 Go into the seawolf5 directory and run:
   $ make
 
 
-===== Troubleshooting =====
+###Troubleshooting
 
 For Fedora (or other systems where stropts.h is missing):
   * create blank file stropts.h in /usr/includecreated blank file stropts.h in /usr/include
