@@ -1,7 +1,7 @@
 ====== Seawolf Software Install ======
 Notes on installing Seawolf stuff.
 
-Written with Fedora, Debian, Mint, and Ubuntu in mind.  All the software _should_ work on Mac as well.
+Written with Fedora, Debian, Mint, and Ubuntu in mind.  All the software _should_ work on Mac as well.  Note that this is not guaranteed to work on recent Fedora releases (>F19).
 
 We assume some basic command line knowledge in order to complete this.
 
