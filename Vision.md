@@ -1,4 +1,4 @@
-The vision folder is where code lives that processes what Seawolf sees and returns uses information.
+The vision folder is where code lives that processes what Seawolf sees and returns useful information.
 
 # Running Code
 Testing the vision code is a two step process.  First, the server needs to be running in the background.  Then you can run the necessary tests.
