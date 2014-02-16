@@ -29,7 +29,7 @@ Seawolf's software is split into a number of repositories, all hosted online on 
 
 You will use the git version control system to get these repositories.  To clone a repository, use the git clone command:
 
-  $ git clone <url>
+  `$ git clone <url>`
 
 Use git clone to get these:
 
@@ -42,35 +42,37 @@ Use git clone to get these:
 
 ####libseawolf
 Go into the libseawolf directory and run:
-  $ make
-  $ sudo make install
-  $ make pylib
-  $ sudo make pylib-install
-  $ sudo ldconfig
+  `$ make`
+  `$ sudo make install`
+  `$ make pylib`
+  `$ sudo make pylib-install`
+  `$ sudo ldconfig`
 
 To test:
   $ python
-  >>> import seawolf
+
+  `>>> import seawolf`
 
 ####swpycv
 Go into the swpycv directory and run:
-  $ make
-  $ sudo make install
-  $ sudo ldconfig
+  `$ make`
+  `$ sudo make install`
+  `$ sudo ldconfig`
 
 ####svr
 Go into the svr directory and run:
-  $ make
-  $ sudo make install
-  $ sudo ldconfig
+  `$ make`
+  `$ sudo make install`
+  `$ sudo ldconfig`
   
 To test:
   $ python
-  >>> import svr
+
+  `>>> import svr`
 
 ####Seawolf
 Go into the seawolf5 directory and run:
-  $ make
+  `$ make`
 
 
 ###Troubleshooting
