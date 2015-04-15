@@ -35,10 +35,10 @@ You will use the git version control system to get these repositories. To clone 
 
 Do this for each of the following URLs
 
-* git@github.com:ncsurobotics/libseawolf.git
-* git@github.com:ncsurobotics/swpycv.git
-* git@github.com:ncsurobotics/svr.git
-* git@github.com:ncsurobotics/seawolf.git
+* `git@github.com:ncsurobotics/libseawolf.git`
+* `git@github.com:ncsurobotics/swpycv.git`
+* `git@github.com:ncsurobotics/svr.git`
+* `git@github.com:ncsurobotics/seawolf.git`
 
 ### Installation
 
